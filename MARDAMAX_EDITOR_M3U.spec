@@ -19,7 +19,10 @@ a = Analysis(
     # donacion_cfg (enlace de PayPal) va compilado dentro del .exe, nunca como archivo suelto
     hiddenimports=ocultos + ["m3u_tester", "epg_tools", "conexiones"]
                   + (["donacion_cfg"] if os.path.exists("donacion_cfg.py") else []),
-    excludes=["tkinter", "matplotlib", "IPython", "pytest"],
+    # Librerías que Streamlit o pandas aprovechan si están instaladas, pero que el editor no usa
+    excludes=["tkinter", "matplotlib", "IPython", "pytest", "scipy", "plotly", "_plotly_utils",
+              "sqlalchemy", "clickhouse_connect", "psycopg2", "openpyxl", "lxml",
+              "pydeck", "setuptools", "pkg_resources"],
     noarchive=False,
 )
 pyz = PYZ(a.pure)
