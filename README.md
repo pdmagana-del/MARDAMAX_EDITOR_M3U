@@ -42,12 +42,6 @@ python -m streamlit run editor_m3u.py
 | `diagnostico_canal.py` | Diagnosticar por qué un canal no responde (403, User-Agent…) |
 | `lanzador.py` | Arranque como aplicación de escritorio (ventana propia) |
 
-## 🛠️ Crear el `.exe`
-
-1. *(Opcional)* Crea `paypal.txt` con tu correo o enlace de PayPal para el botón de donación: se guarda **dentro** del `.exe`, no como archivo visible.
-2. Doble clic en **`preparar_distribucion.bat`**: genera el ejecutable con PyInstaller y deja en `..\DISTRIBUCION` una carpeta limpia y el `.zip` para publicar.
-
-`crear_exe.bat` solo genera el ejecutable (en `dist\`) para uso propio.
 
 ## ⚠️ Aviso
 
